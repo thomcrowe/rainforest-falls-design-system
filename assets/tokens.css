@@ -1,0 +1,47 @@
+/* ============================================================
+   Rainforest Falls — Saint John's Kids · Tulsa
+   Brand tokens (CSS custom properties)
+   Reference var(--rf-*) anywhere in your project.
+   ============================================================ */
+
+:root {
+  /* ---- Color ---- */
+  --rf-canopy: #1B5E3F; /* Canopy Green  — headers, footers, deepest backgrounds */
+  --rf-leaf:   #3A9D5D; /* Leaf Green    — primary buttons, color blocks */
+  --rf-lime:   #A8D85A; /* Lime Mist     — bright accents, highlights, borders */
+  --rf-teal:   #1FA8A0; /* Lagoon Teal   — secondary accents, links */
+  --rf-gold:   #F4B936; /* Toucan Gold   — CTAs, badges (the one thing to tap) */
+  --rf-coral:  #EF5D5D; /* Flower Coral  — playful accent, alerts (a spark) */
+  --rf-bark:   #5A3A28; /* Riverbed Bark — body text, earthy lines */
+  --rf-cream:  #FBF6E9; /* Misty Cream   — page background */
+  --rf-slate:  #6E7B6A; /* Mossy Gray    — captions, metadata */
+
+  /* Support tints */
+  --rf-cream-2: #F3EAD2; /* deeper cream — alt blocks */
+  --rf-white:   #FFFFFF;
+
+  /* ---- Typography ---- */
+  --rf-display: 'Fredoka', system-ui, sans-serif; /* headlines & labels */
+  --rf-body:    'Nunito', system-ui, sans-serif;  /* body & UI */
+
+  /* ---- Type scale ---- */
+  --rf-h1: clamp(42px, 8vw, 76px);
+  --rf-h2: clamp(30px, 4.5vw, 44px);
+  --rf-body-size: 17px;
+  --rf-line: 1.6;
+
+  /* ---- Misc ---- */
+  --rf-radius: 16px;    /* friendly rounded corners */
+  --rf-pill: 999px;     /* pill buttons */
+  --rf-rule: 1px solid rgba(90, 58, 40, .16);
+}
+
+/* ---- Optional helpers ---- */
+.rf-heading { font-family: var(--rf-display); color: var(--rf-canopy); font-weight: 700; }
+.rf-body    { font-family: var(--rf-body); font-size: var(--rf-body-size); line-height: var(--rf-line); color: var(--rf-bark); }
+
+.rf-btn { display:inline-block; font-family:var(--rf-display); font-weight:600; padding:14px 28px; border-radius:var(--rf-pill); text-decoration:none; border:2px solid transparent; cursor:pointer; transition:transform .14s ease; }
+.rf-btn:hover { transform: translateY(-2px); }
+.rf-btn--gold { background:var(--rf-gold); color:var(--rf-bark); }
+.rf-btn--leaf { background:var(--rf-leaf); color:var(--rf-white); }
+.rf-btn--ghost { background:transparent; color:var(--rf-canopy); border-color:var(--rf-leaf); }
